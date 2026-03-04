@@ -1,0 +1,35 @@
+{
+  "name": "feedjs.js",
+  "version": "1.0.0-alpha.0",
+  "description": "",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "feedjs-core": "^1.0.0-alpha.2",
+    "feedjs-runtime": "1.0.0+alpha.0",
+    "feedjs-vite": "1.0.0-alpha.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "keywords": [],
+  "authors": [
+    {
+      "name": "Rapha Panchi",
+      "email": "raphapanchi@gmail.com",
+      "url": "https://github.com/ralphxp"
+    },
+    {
+      "name": "Codizium Team",
+      "email": "hell.codizium@gmail.com",
+      "url": "https://github.com/codizium"
+    }
+  ],
+  "license": "MIT"
+}
